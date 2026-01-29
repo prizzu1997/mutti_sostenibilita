@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mutti - Sostenibilità 2024</title>
+    <!-- Metadati SEO di base -->
+    <meta name="description"
+        content="Scopri l'impegno di Mutti per l'ambiente. Scarica il Report di Sostenibilità 2024.">
+    <!-- Collegamento al foglio di stile esterno -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Google: Inter per pulizia e leggibilità -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Header di navigazione con Logo e Menu -->
+    <header id="main-header">
+        <div class="container">
+            <div class="logo">
+                <!-- Placeholder testuale per il logo, in produzione si userebbe un SVG -->
+                <span class="brand-name">MUTTI <span class="green-text">Sostenibilità</span></span>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#vision">La Visione</a></li>
+                    <li><a href="#data">I Dati 2024</a></li>
+                    <li><a href="#download" class="btn-nav">Scarica Report</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Sezione Hero: Impatto visivo immediato -->
+    <section class="hero">
+        <div class="container hero-content">
+            <h1>Coltiviamo il futuro,<br>rispettando la terra.</h1>
+            <p>Il nostro impegno concreto per una filiera del pomodoro a impatto positivo. Leggi i risultati del 2024.
+            </p>
+            <a href="#download" class="btn-primary">Leggi il Report 2024</a>
+        </div>
+    </section>
+
+    <!-- Sezione Informativa: I pilastri della strategia -->
+    <main>
+        <section id="vision" class="vision-section">
+            <div class="container">
+                <h2>La nostra Strategia Green</h2>
+                <div class="cards-grid">
+                    <!-- Uso dei Web Components per le card -->
+                    <green-card icon="💧" title="Risparmio Idrico"
+                        description="Grazie all'irrigazione di precisione, abbiamo ridotto il consumo d'acqua nei campi del 15% rispetto alla media di settore.">
+                    </green-card>
+
+                    <green-card icon="☀️" title="Energia Pulita"
+                        description="I nostri stabilimenti di Montechiarugolo sono alimentati per il 70% da fonti rinnovabili autoprodotte.">
+                    </green-card>
+
+                    <green-card icon="🤝" title="Filiera Etica"
+                        description="Certificazione 100% contro il caporalato. Incentiviamo la raccolta meccanizzata per garantire dignità ai lavoratori.">
+                    </green-card>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sezione Dati con contatore JS -->
+        <section id="data" class="data-section">
+            <div class="container">
+                <h2>I numeri della sostenibilità</h2>
+                <p style="text-align: center; max-width: 800px; margin: 0 auto 50px; opacity: 0.95; font-size: 1.1rem;">
+                    Dati estratti dal Bilancio di Sostenibilità 2024, che include per la prima volta anche governance e
+                    responsabilità sociale.
+                </p>
+                <div class="stats-container">
+                    <!-- Uso dei Web Components per i contatori -->
+                    <stat-counter target="800" label="Famiglie agricole partner">
+                    </stat-counter>
+
+                    <stat-counter target="1.5" suffix="M €" label="Investiti in sostenibilità (2022-2024)">
+                    </stat-counter>
+
+                    <stat-counter target="110" suffix=" km" label="Distanza media dai campi">
+                    </stat-counter>
+                </div>
+            </div>
+        </section>
+
+        <!-- Nuova sezione: Attività di Sostenibilità -->
+        <section class="activities-section">
+            <div class="container">
+                <h2>Le nostre attività di sostenibilità</h2>
+                <div class="timeline">
+                    <!-- Uso dei Web Components per la timeline -->
+                    <timeline-item year="2023-2024" title="Strategia Green e Scope 3"
+                        description="Lancio della Green Strategy con modello di governance dedicato. Completamento del calcolo delle emissioni Scope 3 per il 2023, fornendo un'impronta carbonica completa come base per strategie di riduzione future.">
+                    </timeline-item>
+
+                    <timeline-item year="2010-2024" title="Partnership con WWF Italia"
+                        description="Collaborazione continuativa per ridurre l'impronta idrica e di carbonio della filiera. Tra il 2010 e il 2015: risparmio di oltre 1 miliardo di litri d'acqua (-4,6%) e riduzione del 27% delle emissioni di CO2 per unità di prodotto.">
+                    </timeline-item>
+
+                    <timeline-item year="2024" title="Filiera Corta e Locale"
+                        description="65% dei pomodori del Nord Italia dall'Emilia-Romagna, 90% di quelli del Sud dalla Puglia. Distanza media di 110 km dagli stabilimenti per ridurre l'impatto dei trasporti.">
+                    </timeline-item>
+
+                    <timeline-item year="Ongoing" title="Energia Rinnovabile"
+                        description="Gli stabilimenti di Montechiarugolo sono alimentati per il 70% da fonti rinnovabili autoprodotte, riducendo la dipendenza da combustibili fossili.">
+                    </timeline-item>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sezione Download (Call to Action finale) -->
+        <section id="download" class="download-section">
+            <div class="container">
+                <div class="download-box">
+                    <h2>Scarica il Bilancio di Sostenibilità 2024</h2>
+                    <p>Accedi al documento completo per approfondire ogni dettaglio delle nostre attività ambientali,
+                        sociali e di governance. Il primo report integrato che va oltre l'ambiente.</p>
+                    <!-- Pulsante che scatena l'evento di download -->
+                    <a href="#" id="downloadBtn" class="btn-large">
+                        <img src="assets/download-icon.svg" alt="Download" class="btn-icon">
+                        Scarica Report Sostenibilità 2024 (PDF)
+                    </a>
+                    <p class="small-text">Formato PDF • Pubblicato Luglio 2025 • Dati 2024</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2025 Mutti S.p.A. - Progetto a scopo didattico (Project Work 17)</p>
+            <div class="socials">
+                <a href="#">LinkedIn</a>
+                <a href="#">Instagram</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Collegamento ai Web Components (deve essere caricato prima) -->
+    <script src="components.js"></script>
+    <!-- Collegamento allo script JS principale -->
+    <script src="script.js"></script>
+</body>
+
+</html>
