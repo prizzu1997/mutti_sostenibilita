@@ -557,13 +557,17 @@ footer .container {
     }
 
     .timeline-item {
-        width: 100%;
+        width: calc(100% - 70px);
+        /* Adjust width considering left margin */
         margin-left: 50px !important;
         margin-right: 0 !important;
+        padding: 20px;
+        /* Reduced padding for mobile */
     }
 
     .timeline-item::before {
-        left: -35px !important;
+        left: -40px !important;
+        /* Adjusted dot position */
         right: auto !important;
     }
 
